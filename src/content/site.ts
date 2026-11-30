@@ -11,8 +11,8 @@ export const site = {
   // Jack confirmed WhatsApp on the same number (2026-11-19).
   whatsappHref: "https://wa.me/447864920248",
   area: "Whole of the UK",
-  // Demo build: keep out of search until Jack says the site is going live.
-  noindex: true,
+  // Live: Jack asked for the site to be indexed (2026-11-30). Set to true to hide it from search again.
+  noindex: false,
 };
 
 export const audiences = [
