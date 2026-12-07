@@ -13,7 +13,7 @@ import { pageMeta } from "@/lib/meta";
 
 export const metadata = pageMeta(
   "/at-the-scene",
-  "At the scene",
+  "What to do at the scene of an accident",
   "Just had a road accident? A calm checklist: make it safe, call 999 if needed, swap details, take photos, don't admit fault, then call Accident Care.",
 );
 

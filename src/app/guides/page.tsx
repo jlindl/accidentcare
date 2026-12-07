@@ -10,7 +10,7 @@ import { breadcrumbLd } from "@/lib/schema";
 export const metadata = {
   ...pageMeta(
     "/guides",
-    "Guides",
+    "Non-fault accident and claim guides",
     "Plain-English guides for drivers, riders and passengers after a non-fault road accident: what to do, who pays, replacement cars, repairs and injury claims.",
   ),
   alternates: { canonical: "/guides", types: { "application/rss+xml": "/guides/rss.xml" } },

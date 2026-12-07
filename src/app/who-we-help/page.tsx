@@ -14,7 +14,7 @@ import { pageMeta } from "@/lib/meta";
 
 export const metadata = pageMeta(
   "/who-we-help",
-  "Who we help",
+  "Help for drivers, riders and passengers",
   "Non-fault accident support for drivers, motorcyclists, taxi and PCO drivers, delivery riders and passengers, anywhere in the UK.",
 );
 

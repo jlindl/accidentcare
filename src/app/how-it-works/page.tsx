@@ -15,7 +15,7 @@ import { pageMeta } from "@/lib/meta";
 
 export const metadata = pageMeta(
   "/how-it-works",
-  "How it works",
+  "How a non-fault accident claim works",
   "From one phone call to a settled claim: how Accident Care arranges recovery, a replacement vehicle, repairs and your non-fault claim, anywhere in the UK.",
 );
 

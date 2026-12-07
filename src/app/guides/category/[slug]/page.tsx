@@ -25,7 +25,9 @@ export async function generateMetadata({ params }: PageProps<"/guides/category/[
   const { slug } = await params;
   const c = getCategory(slug);
   if (!c) return {};
-  return pageMeta(`/guides/category/${c.slug}`, `${c.name} guides`, `${c.description} Plain-English guides from Accident Care, for non-fault accidents anywhere in the UK.`);
+  const meta = pageMeta(`/guides/category/${c.slug}`, `${c.name} guides`, `${c.description} Plain-English guides from Accident Care, for non-fault accidents anywhere in the UK.`);
+  // An empty category has nothing for a searcher yet: keep it out of Google until its first guide is published.
+  return guidesInCategory(c.slug).length > 0 ? meta : { ...meta, robots: { index: false, follow: true } };
 }
 
 /**

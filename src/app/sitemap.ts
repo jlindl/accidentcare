@@ -5,7 +5,7 @@ import { getAllGuides, guidesInCategory } from "@/lib/guides";
 import { absolute } from "@/lib/site-url";
 
 /** When the core pages' copy last changed. Bump it when you edit them. */
-const PAGES_UPDATED = "2026-11-19";
+const PAGES_UPDATED = "2026-12-07";
 
 const day = (iso: string) => new Date(`${iso}T00:00:00.000Z`);
 
@@ -24,7 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const index: MetadataRoute.Sitemap = [{ url: absolute("/guides"), lastModified: day(latest), changeFrequency: "daily", priority: 0.8 }];
 
-  const categories: MetadataRoute.Sitemap = GUIDE_CATEGORIES.map((c) => {
+  // A category with no guides yet is an empty page, so it stays out of the sitemap until it has one.
+  const categories: MetadataRoute.Sitemap = GUIDE_CATEGORIES.filter((c) => guidesInCategory(c.slug).length > 0).map((c) => {
     const newest = guidesInCategory(c.slug)[0];
     return {
       url: absolute(`/guides/category/${c.slug}`),

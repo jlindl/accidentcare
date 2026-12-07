@@ -14,7 +14,7 @@ import { ORG_ID } from "@/lib/schema";
 
 export const metadata = pageMeta(
   "/services",
-  "Services",
+  "Non-fault accident recovery and car hire",
   "Vehicle and motorbike recovery, replacement cars and bikes, managed repairs and no win, no fee injury claims after a non-fault accident. One number: 07864 920248.",
 );
 

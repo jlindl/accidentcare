@@ -12,7 +12,7 @@ import { pageMeta } from "@/lib/meta";
 
 export const metadata = pageMeta(
   "/faqs",
-  "FAQs",
+  "Non-fault accident claim FAQs",
   "Straight answers about non-fault accident claims: what counts as non-fault, what it costs, who we help and what to have ready when you call.",
 );
 
