@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import SmoothScroll from "@/components/SmoothScroll";
+import CookieBanner from "@/components/analytics/CookieBanner";
+import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
 import { site } from "@/content/site";
 import { organizationLd, websiteLd } from "@/lib/schema";
 import { siteUrl } from "@/lib/site-url";
@@ -80,6 +82,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLd).replace(/</g, "\\u003c") }}
         />
         <Analytics />
+        {/* Google Analytics 4: Consent Mode v2, cookies only after "Accept" in the banner. */}
+        <GoogleAnalytics />
+        <CookieBanner />
       </body>
     </html>
   );

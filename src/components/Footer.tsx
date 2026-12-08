@@ -3,6 +3,7 @@ import { disclaimer, legalNotice, services, site } from "@/content/site";
 import { pages } from "@/content/pages";
 import Wordmark from "./Wordmark";
 import { WhatsAppIcon } from "./WhatsAppButton";
+import { CookieSettingsLink } from "./analytics/CookieBanner";
 
 const pageLinks = pages.footer;
 
@@ -67,6 +68,7 @@ export default function Footer() {
         <p className="max-w-[90ch] text-[0.8438rem] leading-[1.6] text-on-dark-muted">{disclaimer}</p>
         <div className="mt-6 flex flex-col gap-3 text-[0.8438rem] text-on-dark-muted sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; 2026 {site.name}</p>
+          <CookieSettingsLink className="w-fit cursor-pointer py-1.5 text-left text-white/85 underline decoration-white/30 underline-offset-4 transition-colors hover:text-go-bright hover:decoration-go-bright" />
           <p>
             Website by{" "}
             <a
