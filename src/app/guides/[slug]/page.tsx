@@ -164,6 +164,21 @@ async function GuidePageContent({ params }: { params: PageProps<"/guides/[slug]"
 
         <div className="container-x grid gap-12 py-[clamp(56px,7vw,96px)] lg:grid-cols-12 lg:gap-10">
           <div className="min-w-0 lg:col-span-8 xl:col-span-7">
+            {/* The sticky list in the sidebar only shows on wide screens; phones get the same links before the guide. */}
+            {toc.length > 1 && (
+              <nav aria-label="In this guide" className="card mb-10 p-6 lg:hidden">
+                <p className="label text-ink/70">In this guide</p>
+                <ol className="mt-4 grid gap-1">
+                  {toc.map((h) => (
+                    <li key={h.id}>
+                      <a href={`#${h.id}`} className="block py-1.5 text-[0.9375rem] leading-snug text-muted underline-offset-4 hover:text-ink hover:underline">
+                        {h.text}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
             <Mdx source={guide.body} />
             <p className="mt-14 rounded-[16px] border border-line bg-surface px-5 py-4 text-[0.875rem] leading-[1.6] text-muted">
               This guide is general information about non-fault road accidents in the UK, not legal or medical advice. Eligibility
