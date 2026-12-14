@@ -240,7 +240,7 @@ export const faqGroups = [
     items: [
       {
         q: "How do I get in touch?",
-        a: "Call us on 07864 920248, or message us on WhatsApp on the same number. One number covers everything, from the first conversation to the end of your claim.",
+        a: "Call us on 07395 417219, or message us on WhatsApp on the same number. One number covers everything, from the first conversation to the end of your claim.",
       },
       {
         q: "What should I do at the scene of an accident?",

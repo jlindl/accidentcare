@@ -6,10 +6,10 @@ export const site = {
   name: "Accident Care",
   descriptor: "Accident claim management",
   tagline: "Get back on the road, stress free.",
-  phoneDisplay: "07864 920248",
-  phoneHref: "tel:+447864920248",
+  phoneDisplay: "07395 417219",
+  phoneHref: "tel:+447395417219",
   // Jack confirmed WhatsApp on the same number (2026-11-19).
-  whatsappHref: "https://wa.me/447864920248",
+  whatsappHref: "https://wa.me/447395417219",
   area: "Whole of the UK",
   // Live: Jack asked for the site to be indexed (2026-11-30). Set to true to hide it from search again.
   noindex: false,

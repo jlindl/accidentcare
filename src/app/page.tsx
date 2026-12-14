@@ -24,7 +24,7 @@ const jsonLd = {
       name: site.name,
       description:
         "Accident claim management for non-fault road traffic accidents: vehicle and motorbike recovery, replacement vehicles, repairs and injury claims.",
-      telephone: "+447864920248",
+      telephone: "+447395417219",
       areaServed: { "@type": "Country", name: "United Kingdom" },
       hasOfferCatalog: {
         "@type": "OfferCatalog",

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-const SHARE_IMAGE = { url: "/opengraph-image", width: 1200, height: 630, alt: "Accident Care: Not your fault. Not your cost. Call 07864 920248." };
+const SHARE_IMAGE = { url: "/opengraph-image", width: 1200, height: 630, alt: "Accident Care: Not your fault. Not your cost. Call 07395 417219." };
 
 /** Per-page metadata that overrides the homepage's canonical and Open Graph URL. */
 export function pageMeta(path: string, title: string, description: string): Metadata {

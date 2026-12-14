@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-export const alt = "Accident Care: Not your fault. Not your cost. Call 07864 920248.";
+export const alt = "Accident Care: Not your fault. Not your cost. Call 07395 417219.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -75,7 +75,7 @@ export default async function Image() {
               fontSize: 30,
             }}
           >
-            Call 07864 920248
+            Call 07395 417219
           </div>
           <div style={{ color: "#55657f" }}>Non-fault accidents, UK-wide</div>
         </div>

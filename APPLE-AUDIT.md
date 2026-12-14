@@ -22,7 +22,7 @@ axe-core 4.11 (WCAG 2.0, 2.1 and 2.2 A/AA plus best practice): **0 violations at
 
 ### Critical (accessibility, blocking): all fixed
 1. **Call bar outside a landmark (axe `region`, mobile).** `accessibility.md`: content must be reachable and understandable by assistive tech. **Fix:** `MobileCallBar` is now an `<aside aria-label="Call Accident Care">`.
-2. **Accessible name didn't contain the visible label.** The buttons read "Call 07864 920248" but were named "Call Accident Care on 07864 920248" (WCAG 2.5.3 Label in Name). **Fix:** visible text is now the name. The icon-only "Call" button on mobile is named "Call 07864 920248".
+2. **Accessible name didn't contain the visible label.** The buttons read "Call 07395 417219" but were named "Call Accident Care on 07395 417219" (WCAG 2.5.3 Label in Name). **Fix:** visible text is now the name. The icon-only "Call" button on mobile is named "Call 07395 417219".
 3. **Small inline targets.** The FAQ phone link was 23px tall and the "Integrate" credit 18px. `accessibility.md › Offer sufficiently sized controls`. **Fix:** both are `inline-block` with vertical padding, now 39px and 34px.
 4. **Reduced transparency had no answer.** The nav and mobile call bar use blur. `accessibility.md`: support Reduce Transparency. **Fix:** `prefers-reduced-transparency: reduce` gives solid surfaces.
 5. **Increased contrast had no answer.** `accessibility.md`: "ensure it at least provides a higher contrast color scheme when the system setting Increase Contrast is turned on." **Fix:** `prefers-contrast: more` darkens muted text (`#3d4655`) and firms up the hairlines.

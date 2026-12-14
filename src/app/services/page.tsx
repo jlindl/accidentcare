@@ -15,7 +15,7 @@ import { ORG_ID } from "@/lib/schema";
 export const metadata = pageMeta(
   "/services",
   "Non-fault accident recovery and car hire",
-  "Vehicle and motorbike recovery, replacement cars and bikes, managed repairs and no win, no fee injury claims after a non-fault accident. One number: 07864 920248.",
+  "Vehicle and motorbike recovery, replacement cars and bikes, managed repairs and no win, no fee injury claims after a non-fault accident. One number: 07395 417219.",
 );
 
 const icons: LucideIcon[] = [Truck, Car, Wrench, HeartPulse, Headset];
@@ -25,7 +25,7 @@ const jsonLd = {
   "@type": "ProfessionalService",
   "@id": ORG_ID,
   name: site.name,
-  telephone: "+447864920248",
+  telephone: "+447395417219",
   areaServed: { "@type": "Country", name: "United Kingdom" },
   hasOfferCatalog: {
     "@type": "OfferCatalog",

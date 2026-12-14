@@ -34,7 +34,7 @@ const siteLd = { "@context": "https://schema.org", "@graph": [organizationLd(), 
 
 const title = "Accident Care | Non-fault accident claims, anywhere in the UK";
 const description =
-  "Had an accident that wasn't your fault? Accident Care arranges recovery, a replacement car or motorbike, repairs and your claim. No win, no fee. Call 07864 920248.";
+  "Had an accident that wasn't your fault? Accident Care arranges recovery, a replacement car or motorbike, repairs and your claim. No win, no fee. Call 07395 417219.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

@@ -58,7 +58,7 @@ export const site = {
     "Accident Care helps people who were hurt start an injury claim on a no win, no fee basis. If the claim isn't successful, the customer doesn't pay a fee. Any fee on a successful claim is explained before the customer goes ahead.",
     "In a non-fault claim, costs such as recovery, a replacement vehicle and repairs are claimed from the at-fault driver's insurer, not from the customer.",
     "Accident Care deals with the at-fault driver's insurer and the paperwork, and supports the claim until it is settled.",
-    "Everything starts with one phone call to Accident Care on 07864 920248, and the same number takes WhatsApp messages. One number covers the whole claim, from the first conversation to the end.",
+    "Everything starts with one phone call to Accident Care on 07395 417219, and the same number takes WhatsApp messages. One number covers the whole claim, from the first conversation to the end.",
     "On the first call, Accident Care checks whether the accident wasn't the customer's fault and explains what they're entitled to. There's no obligation.",
     "For taxi, PCO and delivery drivers, Accident Care focuses on getting them back on the road and working again as part of the claim.",
     "Eligibility depends on the circumstances of each accident.",
