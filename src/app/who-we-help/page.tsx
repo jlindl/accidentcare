@@ -87,7 +87,22 @@ export default function WhoWeHelpPage() {
             pointsLabel="How we help"
             photo={a.photo}
             flip={i % 2 === 1}
-          />
+          >
+            {a.guides && (
+              <div className="mt-6">
+                <h3 className="label text-ink/70">Read our guides</h3>
+                <ul className="mt-3 grid gap-2">
+                  {a.guides.map((g) => (
+                    <li key={g.href}>
+                      <a href={g.href} className="text-[1rem] leading-[1.5] text-go-deep underline underline-offset-4 hover:text-ink">
+                        {g.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </FeatureSplit>
         ))}
       </div>
 
