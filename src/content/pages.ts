@@ -110,6 +110,8 @@ export type AudienceDetail = {
   intro: string;
   helps: string[];
   photo: PhotoKey;
+  /** Guides written for this audience, linked under its section on /who-we-help. */
+  guides?: { title: string; href: string }[];
 };
 
 export const audienceDetails: AudienceDetail[] = [
@@ -139,6 +141,10 @@ export const audienceDetails: AudienceDetail[] = [
       "We know every day without your vehicle costs you work. From the first call, we focus on getting you moving again as part of your claim.",
     helps: ["A replacement vehicle so you can keep working", "Recovery and repairs arranged", "We deal with the at-fault insurer", "Injury claims if you were hurt"],
     photo: "taxi",
+    guides: [
+      { title: "Non-fault accident claim for taxi and PCO drivers", href: "/guides/non-fault-accident-claim-for-taxi-drivers" },
+      { title: "Replacement car after a non-fault accident for taxi drivers", href: "/guides/taxi-and-pco-replacement-vehicle-after-a-non-fault-accident" },
+    ],
   },
   {
     key: "delivery",
